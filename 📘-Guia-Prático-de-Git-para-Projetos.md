@@ -1,5 +1,3 @@
-# 📘 Guia Prático de Git para Projetos
-
 Este é um manual com os principais comandos e práticas para usar o Git no dia a dia de forma simples, organizada e eficiente.
 
 ---
