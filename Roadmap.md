@@ -78,4 +78,4 @@ Cada fase do projeto é uma oportunidade de crescimento e aprendizado coletivo. 
 
 ---
 
-**Última modificação em:** 2025-04-17 17:28:00
+**Última modificação em:** 2025-04-17 18:58:00
