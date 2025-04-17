@@ -69,3 +69,13 @@ Nesta fase, o objetivo é estruturar o sistema de cadastro de associados da asso
 Cada fase do projeto é uma oportunidade de crescimento e aprendizado coletivo. Se você deseja contribuir, seja com código, sugestões ou correções, fique à vontade para entrar em contato ou enviar pull requests!
 
 🔗 [Contribua aqui](#)
+
+---
+
+> ⚠️ **Este Wiki está em construção.**  
+> Ainda estou estruturando os conteúdos e links. Algumas páginas podem estar vazias ou indisponíveis.  
+> Esta é uma versão inicial da estrutura e pode ser atualizada conforme o projeto evolui.
+
+---
+
+**Última modificação em:** 2025-04-17 17:28:00
