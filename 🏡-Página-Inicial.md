@@ -1,4 +1,4 @@
-# 🏡 Home | Wiki do Projeto VolunteerCodeCarajas
+# 🗂️ Página Inicial | Wiki do Projeto VolunteerCodeCarajas
 
 👋 Bem-vindo(a) ao Wiki do **VolunteerCodeCarajas**!
 
