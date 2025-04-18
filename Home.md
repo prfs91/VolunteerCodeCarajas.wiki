@@ -156,3 +156,5 @@ Se você tem sugestões, deseja colaborar ou quer conversar sobre o projeto:
 > Esta é uma versão inicial da estrutura e pode ser atualizada conforme o projeto evolui.
 
 ---
+
+**Última modificação em:** 2025/04/18
