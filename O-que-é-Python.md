@@ -1,5 +1,8 @@
 # 📌 1. O que é Python?
 
+| 🏡 [Home](wiki)             | 🐍 [Linguagem Python](O-que-é-Python)                     |
+|--------------------------|----------------------------------|
+
 🐍 **Python** é uma linguagem de programação de alto nível, interpretada, multiparadigma e de propósito geral.   
 Se isso parece complicado à primeira vista, não se preocupe — vamos explicar cada termo com clareza, como se estivéssemos conversando com alguém totalmente novo no assunto.
 
