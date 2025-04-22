@@ -1,5 +1,8 @@
 # 🔄 Fluxos Importantes
 
+| 🏡 [Home](Home)             |
+|--------------------------|
+
 > **Guia introdutório para novos colaboradores e desenvolvedores do projeto VolunteerCodeCarajas**.
 Este documento serve como mapa inicial para entender os principais fluxos de trabalho envolvidos no desenvolvimento local, colaboração e manutenção do sistema.
 
