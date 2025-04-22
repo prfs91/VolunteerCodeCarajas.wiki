@@ -37,7 +37,7 @@ Veja os planos futuros e funcionalidades a serem implementadas:
 Este projeto foi desenvolvido com foco em ferramentas modernas, acessíveis e que promovem boas práticas em engenharia de dados e desenvolvimento web.
 
 ### 💻 Linguagens de Programação
-- Python
+- [Python](./Linguagem-Python)
 
 ### 📚 Bibliotecas e Frameworks
 - Django
@@ -157,4 +157,4 @@ Se você tem sugestões, deseja colaborar ou quer conversar sobre o projeto:
 
 ---
 
-**Última modificação em:** 2025/04/18
+**Última modificação em:** 2025/04/21
